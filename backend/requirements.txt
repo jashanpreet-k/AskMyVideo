@@ -1,0 +1,13 @@
+chromadb
+numpy
+fastapi
+uvicorn
+python-dotenv
+yt-dlp[default]
+pydantic
+aiohttp
+beautifulsoup4
+webvtt-py
+google-genai
+openai
+ddgs
